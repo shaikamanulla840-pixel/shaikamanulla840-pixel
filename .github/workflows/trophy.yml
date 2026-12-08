@@ -15,24 +15,30 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     steps:
-      - name: generate trophy.svg
-        env:
-          GITHUB_USERNAME: ${{ github.repository_owner }}
+      - name: Generate trophy.svg locally
+        uses: Erik-Donath/github-profile-trophy@eb0893b31de06841663555d10aa43eb7cf27952f
+        with:
+          username: ${{ github.repository_owner }}
+          file: dist/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: onedark
+          max-rows: 1
+          max-cols: -1
+          margin-width: 4
+          margin-height: 0
+          no-background: true
+          no-frame: false
+
+      - name: Validate generated trophy.svg
         run: |
           set -euo pipefail
-          mkdir -p dist
-          curl --fail --location --silent --show-error --retry 3 \
-            "https://github-profile-trophy.vercel.app/?username=${GITHUB_USERNAME}&theme=onedark&column=-1&margin-w=4&margin-h=0&no-bg=true" \
-            --output dist/trophy.svg
-          grep -q '<svg' dist/trophy.svg || {
-            echo "Downloaded trophy response is not a valid SVG" >&2
-            exit 1
-          }
+          test -s dist/trophy.svg
+          grep -Eq '<svg([[:space:]>])' dist/trophy.svg
 
-      - name: push trophy.svg to the output branch
+      - name: Publish trophy.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: trophy-output
