@@ -65,9 +65,7 @@
 
 ###
 
-<br clear="both">
 
-<img align="right" src="./assets/status.gif" width="155" alt="Status GIF" />
 
 ###
 
@@ -97,6 +95,10 @@
 <div data-importer="stats" align="center">
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/stats-output/stats.svg?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=true" height="130" alt="stats graph" /> <br>
   <img src="https://streak-stats.demolab.com?user=shaikamanulla840-pixel&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=4" height="130" alt="streak graph" /> <br>
+  <br clear="both">
+
+<img align="right" src="./assets/status.gif" width="120" alt="Status GIF" />
+
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/languages-output/languages.svg?locale=en&hide_title=true&layout=compact&card_width=320&langs_count=10&theme=dark&hide_border=true" height="130" alt="languages graph" /> <br>
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/trophy-output/trophy.svg?theme=onedark&column=-1&row=1&margin-w=4&margin-h=0&no-frame=false&no-bg=true" height="150" alt="trophy graph" /> <br>
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/activity-graph-output/activity-graph.svg?theme=chartreuse-dark&custom_title=Contribution%20Graph&line=00FF00&area=false&point=FFFF00&title_color=00FF00&hide_title=true&hide_border=true&color=FFFFFF" height="150" alt="activity-graph graph"  />
