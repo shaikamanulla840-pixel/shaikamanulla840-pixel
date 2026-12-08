@@ -3,6 +3,10 @@
 ### Technologies & Interests<br>- **Cybersecurity:** SOC, Network Security, Threat Detection, Nmap, Wireshark<br>- **Programming:** Python, JavaScript, TypeScript<br>- **Development:** React, Node.js, REST APIs<br>- **Tools:** Linux, Git, GitHub, VMware<br><br>
 ### Current Focus<br>Strengthening my cybersecurity skills, developing practical projects, and continuously learning emerging technologies.<br><br>**Always learning. Always building. Always improving.**</h5>
 
+<div align="center">
+  <img src="./assets/moon-knight.gif" height="155" alt="Moon Knight GIF" />
+</div>
+
 ###
 
 <br clear="both">
@@ -63,9 +67,7 @@
 
 <br clear="both">
 
-<div data-importer="image" align="center">
-  <img data-importer="image" height="155" src="https://media1.tenor.com/m/ExOqM35Cn-UAAAAd/moon-moon-knight.gif"  />
-</div>
+<img align="right" src="./assets/status.gif" width="155" alt="Status GIF" />
 
 ###
 
