@@ -4,7 +4,7 @@
 ### Current Focus<br>Strengthening my cybersecurity skills, developing practical projects, and continuously learning emerging technologies.<br><br>**Always learning. Always building. Always improving.**</h5>
 
 <div align="center">
-  <img src="./assets/moon-knight.gif" height="155" alt="Moon Knight GIF" />
+  <img src="./assets/moon-knight.gif" height="180" alt="Moon Knight GIF" />
 </div>
 
 ###
