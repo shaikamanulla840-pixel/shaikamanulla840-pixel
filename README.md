@@ -142,12 +142,10 @@
 
 
 
-<div align="center">
-  <img src="./assets/profile-circle.png" width="350" alt="Shaik Amanulla" />
-</div>
+
 
 <div align="center">
-  <img src="./assets/profile-circle1.png" width="350" alt="Shaik Amanulla" />
+  <img src="./assets/profile-circle1.png" width="250" alt="Shaik Amanulla" />
 </div>
 
 ###
