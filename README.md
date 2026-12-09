@@ -145,7 +145,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/profile-circle.png" width="450" alt="Shaik Amanulla" />
+  <img src="./assets/profile-circle.png" width="350" alt="Shaik Amanulla" />
 </div>
 
 ###
