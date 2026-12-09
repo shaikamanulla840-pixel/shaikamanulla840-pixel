@@ -3,8 +3,6 @@
 ### Technologies & Interests<br>- **Cybersecurity:** SOC, Network Security, Threat Detection, Nmap, Wireshark<br>- **Programming:** Python, JavaScript, TypeScript<br>- **Development:** React, Node.js, REST APIs<br>- **Tools:** Linux, Git, GitHub, VMware<br><br>
 ### Current Focus<br>Strengthening my cybersecurity skills, developing practical projects, and continuously learning emerging technologies.<br><br>**Always learning.**</h5> 
 
-## 🏆 Certifications
-
 ### Microsoft Certified: Fabric Data Engineer Associate
 - **Issuing Organization:** Microsoft
 - **Certification:** DP-700
