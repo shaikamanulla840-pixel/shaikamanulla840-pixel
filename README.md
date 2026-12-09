@@ -107,7 +107,7 @@
 <img align="right" src="./assets/status.gif" width="120" alt="Status GIF" />
 
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/languages-output/languages.svg?locale=en&hide_title=true&layout=compact&card_width=320&langs_count=10&theme=dark&hide_border=true" height="130" alt="languages graph" /> <br>
-  <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/trophy-output/trophy.svg?theme=onedark&column=-1&row=1&margin-w=4&margin-h=0&no-frame=false&no-bg=true" height="150" alt="trophy graph" /> <br>
+<img src="https://github-profile-trophy.vercel.app/?username=shaikamanulla840-pixel&theme=onedark&no-frame=true&no-bg=true&row=1" height="150" alt="trophy graph" /> <br>
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/activity-graph-output/activity-graph.svg?theme=chartreuse-dark&custom_title=Contribution%20Graph&line=00FF00&area=false&point=FFFF00&title_color=00FF00&hide_title=true&hide_border=true&color=FFFFFF" height="150" alt="activity-graph graph"  />
 </div>
 
