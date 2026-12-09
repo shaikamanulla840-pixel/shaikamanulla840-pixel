@@ -1,7 +1,16 @@
 <h5 data-importer="text" align="left"># Hi, I'm Shaik Amanulla 👋<br><br>**Cybersecurity Enthusiast | Aspiring SOC Analyst | Developer**<br><br>I'm a B.Tech Computer Science student specializing in Cyber Security, passionate about building practical solutions at the intersection of cybersecurity, software development, and AI.<br><br>
 ### About Me<br>- 🎓 B.Tech CSE (Cyber Security) student, graduating in 2027.<br>- 🛡️ Interested in SOC operations, threat detection, security monitoring, and incident response.<br>- 💻 Exploring Python, JavaScript, TypeScript, and full-stack development.<br>- 🤖 Working with AI/ML concepts, log analysis, and anomaly detection.<br>- 🔍 Building projects and gaining hands-on experience through labs and research.<br><br>
 ### Technologies & Interests<br>- **Cybersecurity:** SOC, Network Security, Threat Detection, Nmap, Wireshark<br>- **Programming:** Python, JavaScript, TypeScript<br>- **Development:** React, Node.js, REST APIs<br>- **Tools:** Linux, Git, GitHub, VMware<br><br>
-### Current Focus<br>Strengthening my cybersecurity skills, developing practical projects, and continuously learning emerging technologies.<br><br>**Always learning. Always building. Always improving.**</h5>
+### Current Focus<br>Strengthening my cybersecurity skills, developing practical projects, and continuously learning emerging technologies.<br><br>**Always learning.**</h5> 
+
+## 🏆 Certifications
+
+### Microsoft Certified: Fabric Data Engineer Associate
+- **Issuing Organization:** Microsoft
+- **Certification:** DP-700
+- **Earned:** December 2026
+- **Credential:** [Verify Certification](https://learn.microsoft.com/api/credentials/share/en-us/ShaikAmanulla-4440/ED1733242FC4D051?sharingId=9ED4E596395D286D)
+
 
 <div align="center">
   <img src="./assets/moon-knight.gif" height="250" alt="Moon Knight GIF" />
