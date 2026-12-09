@@ -144,5 +144,9 @@
   <img src="./assets/profile.webp.jpeg" width="250" alt="Shaik Amanulla" />
 </div>
 
+<div align="center">
+  <img src="./assets/profile-dark.png" width="400" alt="Shaik Amanulla" />
+</div>
+
 ###
 ###
