@@ -103,10 +103,14 @@
   
   
 
-  <div align="center">
+ <div align="center">
   <img src="https://streak-stats.demolab.com?user=shaikamanulla840-pixel&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=4" height="150" alt="streak graph" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/languages-output/languages.svg" height="150" alt="languages graph" />
 </div>
+
+<br>
+<br>
 
 <img align="right" src="./assets/status.gif" width="120" alt="Status GIF" />
 
