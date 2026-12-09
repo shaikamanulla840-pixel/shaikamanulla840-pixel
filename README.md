@@ -140,9 +140,7 @@
 
 
 
-<div align="center">
-  <img src="./assets/profile.webp.jpeg" width="250" alt="Shaik Amanulla" />
-</div>
+
 
 <div align="center">
   <img src="./assets/profile-circle.png" width="350" alt="Shaik Amanulla" />
