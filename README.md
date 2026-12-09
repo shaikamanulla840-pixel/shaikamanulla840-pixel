@@ -100,7 +100,7 @@
 <br clear="both" />
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/shaikamanulla840-pixel/shaikamanulla840-pixel/stats-output/stats.svg?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=true" height="130" alt="stats graph" /> <br>
+  
   <img src="https://streak-stats.demolab.com?user=shaikamanulla840-pixel&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=4" height="130" alt="streak graph" /> <br>
   <br clear="both">
 
