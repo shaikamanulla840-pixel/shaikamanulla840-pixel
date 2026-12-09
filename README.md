@@ -137,12 +137,12 @@
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="46" height="30" alt="medium logo"  />
 </div>
 
-###
 
-###
+
 
 <div align="center">
-  <img src="./assets/profile.webp" width="250" alt="Shaik Amanulla" />
+  <img src="./assets/profile.webp.jpeg" width="250" alt="Shaik Amanulla" />
 </div>
+
 ###
 ###
