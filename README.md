@@ -139,8 +139,11 @@
 
 ###
 
-<div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="./assets/banner.png" alt="Profile banner" />
+###
+
+<div align="center">
+  <img src="./assets/profile.webp" width="250" alt="Shaik Amanulla" />
 </div>
 
+###
 ###
